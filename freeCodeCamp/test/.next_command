@@ -162,3 +162,13 @@ rm src
 rmdir src
 ls --color=auto
 mkdir client/src
+mv client/src/index.html
+mv index.html src
+cd client/src
+ls --color=auto
+cd ../..
+ls --color=auto
+find
+touch index.html
+ls --color=auto
+mv index.html client/src
