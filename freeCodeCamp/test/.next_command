@@ -216,3 +216,4 @@ cd images
 cs ../../..
 cd ../../..
 cd images
+ls --color=auto
