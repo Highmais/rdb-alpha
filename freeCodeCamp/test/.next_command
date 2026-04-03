@@ -248,3 +248,12 @@ rmdir images/website
 rm images/website
 rmdir images
 ls --color=auto
+mkdir icons client/assets/
+mkdir client/assets/ icons
+find client/assets
+find -name icons
+rmdir icons
+mkdir client/assets/ icons
+find icons
+find -name icons
+mkdir client/assets/icons
