@@ -74,3 +74,4 @@ ls --color=auto README.md
 ls --color=auto more
 ls --color=auto < README.md > more
 more README.md
+ls --color=auto
