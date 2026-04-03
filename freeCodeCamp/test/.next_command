@@ -281,3 +281,4 @@ rm --help
 rm -r icons
 rm -r fonts
 ls --color=auto
+touch package.json
