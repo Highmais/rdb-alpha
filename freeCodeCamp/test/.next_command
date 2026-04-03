@@ -152,3 +152,5 @@ ls --color=auto
 mv roboto.woff fonts
 find
 mv lato.ttf fonts
+mv nemlo.otf fonts
+mv menlo.otf fonts
