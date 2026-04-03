@@ -45,3 +45,5 @@ cd freecodecamp
 cd freeCodeCamp
 pwd
 ls --color=auto
+test
+cd test
