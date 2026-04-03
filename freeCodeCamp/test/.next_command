@@ -187,3 +187,14 @@ find -name src
 find
 cd client
 mkdir assets
+cd /
+cd assets
+cd /website/client/assets
+cd ~
+cd assets
+cd website
+ls --color=auto
+clear
+cd workspace
+cd /workspace/project/website/client
+cd assets
