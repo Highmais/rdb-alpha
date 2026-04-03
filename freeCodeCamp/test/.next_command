@@ -269,3 +269,4 @@ touch client/assets/fonts/robot-light.woff
 find client/assets/fonts/
 rm client/assets/fonts/robot-light.woff
 touch client/assets/fonts/roboto-light.woff
+find client/assets/fonts
