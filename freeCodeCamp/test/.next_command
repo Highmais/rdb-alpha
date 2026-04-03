@@ -85,3 +85,4 @@ ls --color=auto
 mroe index.js
 mroe index.js
 more index.js
+cd ..
