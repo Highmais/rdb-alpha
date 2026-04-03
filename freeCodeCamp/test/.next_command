@@ -200,3 +200,4 @@ cd /workspace/project/website/client
 cd assets
 mkdir images
 cd images
+touch background.jpg
