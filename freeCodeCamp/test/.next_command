@@ -67,3 +67,4 @@ https://raw.githubusercontent.com/freeCodeCamp/learn-bash-by-building-a-boilerpl
 ls --color=auto l
 __vsc_prompt_cmd_original
 ls --color=auto -l
+cd has
