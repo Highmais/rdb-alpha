@@ -247,3 +247,4 @@ rmdir images
 rmdir images/website
 rm images/website
 rmdir images
+ls --color=auto
