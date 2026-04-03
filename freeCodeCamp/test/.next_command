@@ -278,3 +278,5 @@ help
 rm -help
 rm --h
 rm --help
+rm -r icons
+rm -r fonts
