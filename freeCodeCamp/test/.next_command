@@ -125,3 +125,5 @@ cp background images
 cp background.jpg images
 ls --color=auto
 cd images
+l
+ls --color=auto
