@@ -129,3 +129,5 @@ l
 ls --color=auto
 cd..
 cd ..
+more images
+ls --color=auto
