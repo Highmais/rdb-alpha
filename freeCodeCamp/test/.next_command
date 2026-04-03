@@ -201,3 +201,17 @@ cd assets
 mkdir images
 cd images
 touch background.jpg
+cd
+cd /workspace/project/website/client
+cd ..
+ls --color=auto
+cd client
+cd assets
+cd ..
+cd ..
+cd assets
+cd client
+cd assets
+cd images
+cs ../../..
+cd ../../..
