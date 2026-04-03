@@ -217,3 +217,11 @@ cs ../../..
 cd ../../..
 cd images
 ls --color=auto
+mv header.png website
+cd ..
+mv header.png images
+ls --color=auto
+cd images
+ls --color=auto
+touch header.png
+mv header.png ..
