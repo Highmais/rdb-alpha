@@ -131,3 +131,4 @@ cd..
 cd ..
 more images
 ls --color=auto
+rm background.jpg
