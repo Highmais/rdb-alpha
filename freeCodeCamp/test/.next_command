@@ -156,3 +156,9 @@ mv nemlo.otf fonts
 mv menlo.otf fonts
 find
 mkdir client
+mkdir src
+ls --color=auto
+rm src
+rmdir src
+ls --color=auto
+mkdir client/src
