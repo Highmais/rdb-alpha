@@ -295,3 +295,5 @@ more README.md
 echo from the commade line >> README.md
 more README.md
 echo from the command line >> README.md
+more README > md
+more README.md
