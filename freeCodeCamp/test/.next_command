@@ -225,3 +225,4 @@ cd images
 ls --color=auto
 touch header.png
 mv header.png ..
+ls --color=auto
