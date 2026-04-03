@@ -257,3 +257,4 @@ mkdir client/assets/ icons
 find icons
 find -name icons
 mkdir client/assets/icons
+mv CodeAlly.svg client/assets/icons/
